@@ -20,6 +20,6 @@ Clean Tweaks prüft beim Start (höchstens einmal am Tag) selbst, ob es eine neu
 
 ## Sicherheit
 
-- Läuft lokal, keine Telemetrie. Netzwerk nur für zwei abschaltbare Dinge: die Update-Prüfung bei GitHub und das einmalige Laden von Spiel-Covern und kurzen Trailern aus Steams öffentlichen Shop-Daten (nur die Spiel-Nummer wird abgefragt).
+- Läuft lokal, keine Telemetrie. Netzwerk nur für zwei abschaltbare Dinge: die Update-Prüfung bei GitHub und Spiel-Cover und Trailer aus Steams öffentlichen Shop-Daten bzw. für Spiele ohne Steam-Seite offizielle Trailer über youtube-nocookie.com (nur die Spiel-Nummer wird abgefragt).
 - Updates werden nur von github.com geladen und per SHA-256-Prüfsumme kontrolliert.
 - Defender, Firewall, Updates, UAC und Anti-Cheat werden nie angefasst. Keine RAM-Cleaner, keine Registry-Tricks ohne Dokumentation.
